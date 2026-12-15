@@ -46,6 +46,6 @@ ip_sources(${IP} SYSTEMVERILOG
 # Link the IP to its dependencies
 ip_link(${IP}
     pulp_platform::pkg::riscv_dbg
-    lowrisc::ip::prim_cells
+    lowrisc::prim::prim_cells
     pulp_platform::ip::common_cells
 )
